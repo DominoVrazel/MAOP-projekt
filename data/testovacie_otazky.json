@@ -1,0 +1,17 @@
+[
+  {"otazka": "Aký elektrobicykel do terénu máte a koľko stojí?", "typ": "ontológia", "ocakavany_zdroj": [], "klucove_slova": ["Tygon R50", "4999"]},
+  {"otazka": "Hľadám horský bicykel do 1000 eur, čo mi odporúčate?", "typ": "ontológia", "ocakavany_zdroj": [], "klucove_slova": ["Manhattan 70", "Marlin 7"]},
+  {"otazka": "Z akej krajiny pochádza značka Kellys?", "typ": "ontológia", "ocakavany_zdroj": [], "klucove_slova": ["Slovensk"]},
+  {"otazka": "Ktoré bicykle patria do prémiovej triedy?", "typ": "ontológia", "ocakavany_zdroj": [], "klucove_slova": ["Tarmac", "Tygon", "Rift Zone"]},
+  {"otazka": "Koľko stojí Cannondale Topstone 3 a aký je to typ bicykla?", "typ": "ontológia", "ocakavany_zdroj": [], "klucove_slova": ["1299", "gravel"]},
+  {"otazka": "Akou najvyššou rýchlosťou môže motor elektrobicykla pomáhať pri šliapaní a aký môže mať výkon?", "typ": "dokumenty", "ocakavany_zdroj": [9, 4], "klucove_slova": ["25 km/h", "250 W"]},
+  {"otazka": "Do koľkých dní môžem odstúpiť od zmluvy, keď kúpim bicykel cez internet?", "typ": "dokumenty", "ocakavany_zdroj": [10], "klucove_slova": ["14 dní"]},
+  {"otazka": "Do koľkých dní môžem vrátiť bicykel kúpený cez internet?", "typ": "dokumenty", "ocakavany_zdroj": [10], "klucove_slova": ["14 dní"]},
+  {"otazka": "Pri akej teplote treba skladovať batériu elektrobicykla?", "typ": "dokumenty", "ocakavany_zdroj": [4], "klucove_slova": ["10", "20"]},
+  {"otazka": "Čím mám mazať reťaz na bicykli?", "typ": "dokumenty", "ocakavany_zdroj": [7, 8, 1], "klucove_slova": ["olej|maziv"]},
+  {"otazka": "Čo treba skontrolovať pred každou jazdou?", "typ": "dokumenty", "ocakavany_zdroj": [1, 3, 5, 6], "klucove_slova": ["brzd"]},
+  {"otazka": "Ako sa mám starať o batériu na Kellys Tygon R50?", "typ": "kombinovaná", "ocakavany_zdroj": [4], "klucove_slova": ["batéri", "Tygon"]},
+  {"otazka": "Aký uťahovací moment sa používa pri montáži Specialized Tarmac SL8?", "typ": "kombinovaná", "ocakavany_zdroj": [2], "klucove_slova": ["Nm"]},
+  {"otazka": "Čo znamená značka Minimum Insertion na sedlovke bicykla Giant?", "typ": "kombinovaná", "ocakavany_zdroj": [3], "klucove_slova": ["sedlovk"]},
+  {"otazka": "Aký tlak mám nahustiť do pneumatík na Kross Trans 4.0?", "typ": "kombinovaná", "ocakavany_zdroj": [8], "klucove_slova": ["tlak", "pneumatik"]}
+]

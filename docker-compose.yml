@@ -1,0 +1,55 @@
+# Celá aplikácia jedným príkazom:  docker compose up -d   →  http://localhost:7860
+# Prvé spustenie stiahne modely (cca 4,5 GB) a zaindexuje PDF, preto trvá niekoľko minút.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m          # model ostane načítaný, ďalšie otázky sú rýchle
+      OLLAMA_FLASH_ATTENTION: "1"     # menšia spotreba pamäte (6 GB VRAM)
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      retries: 30
+    # GPU (NVIDIA). Na počítači bez NVIDIA karty tento blok zmaž – pobeží to na CPU, len pomalšie.
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  # jednorazovo stiahne modely do volume "ollama"
+  ollama-init:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull ${LLM_MODEL:-gemma3:4b} && ollama pull ${EMBED_MODEL:-bge-m3}"]
+    restart: "no"
+
+  app:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      LLM_MODEL: ${LLM_MODEL:-gemma3:4b}
+      EMBED_MODEL: ${EMBED_MODEL:-bge-m3}
+    volumes:
+      - chroma:/app/chroma_db
+    depends_on:
+      ollama-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+volumes:
+  ollama:
+  chroma:

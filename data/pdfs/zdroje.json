@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "subor": "01_trek_navod_na_pouzitie_sk.pdf",
+    "nazov": "Trek – Návod na použitie bicykla (Rev6, 2026)",
+    "vydavatel": "Trek Bicycle Corporation",
+    "jazyk": "sk",
+    "url": "https://media.trekbikes.com/image/upload/TrekBicycleOwnersManual_SK-SK_Rev6_Apr2026.pdf",
+    "znacka": "Trek",
+    "tema": "návod na použitie, údržba, bezpečnosť"
+  },
+  {
+    "id": 2,
+    "subor": "02_specialized_tarmac_sl8_navod_sk.pdf",
+    "nazov": "Specialized Tarmac SL8 – Používateľská príručka (2024)",
+    "vydavatel": "Specialized Bicycle Components",
+    "jazyk": "sk",
+    "url": "https://media.specialized.com/support/collateral/2024_TARMAC_SL8_USER_MANUAL_SLOVAK.pdf",
+    "znacka": "Specialized",
+    "tema": "cestný bicykel, montáž, nastavenie"
+  },
+  {
+    "id": 3,
+    "subor": "03_giant_owners_manual_en.pdf",
+    "nazov": "Giant – Bicycle Owner's Manual (V13.1)",
+    "vydavatel": "Giant Bicycles",
+    "jazyk": "en",
+    "url": "https://static.giant-bicycles.com/Manuals/Giant_Onlineversion_English_1793800917.pdf",
+    "znacka": "Giant",
+    "tema": "návod na použitie, údržba, bezpečnosť"
+  },
+  {
+    "id": 4,
+    "subor": "04_kellys_ebike_navod_sk.pdf",
+    "nazov": "Kellys – Návod na použitie E-BIKE",
+    "vydavatel": "Kellys Bicycles",
+    "jazyk": "sk (indexovaná slovenská časť viacjazyčného návodu)",
+    "url": "https://pictures.kellysbike.com/images/downloads/93/93/MANUAL_W_EBIKE_20261120.pdf",
+    "strany": [
+      272,
+      308
+    ],
+    "znacka": "Kellys",
+    "tema": "elektrobicykel, batéria, motor, nabíjanie"
+  },
+  {
+    "id": 5,
+    "subor": "05_cannondale_owners_manual_en.pdf",
+    "nazov": "Cannondale – Bicycle Owner's Manual (rev 2)",
+    "vydavatel": "Cannondale (Cycling Sports Group)",
+    "jazyk": "en",
+    "url": "https://www.cannondale.com/-/media/files/manual-uploads/cy23/138690-rev-2-cd-cannondale-bicycle-owners-manual-1122web.ashx",
+    "znacka": "Cannondale",
+    "tema": "návod na použitie, údržba, bezpečnosť"
+  },
+  {
+    "id": 6,
+    "subor": "06_marin_owners_manual_en.pdf",
+    "nazov": "Marin – Bicycle Owner's Manual",
+    "vydavatel": "Marin Bikes",
+    "jazyk": "en",
+    "url": "https://cdn.shopify.com/s/files/1/0931/9455/1645/files/MARIN_OWNERS_MANUAL.pdf?v=1747056767",
+    "znacka": "Marin",
+    "tema": "návod na použitie, odpruženie, údržba",
+    "oprava_kodovania": true
+  },
+  {
+    "id": 7,
+    "subor": "07_rock_machine_navod_cz_sk.pdf",
+    "nazov": "Rock Machine – Návod na obsluhu (Manhattan)",
+    "vydavatel": "Bike Fun International (dokument hostovaný predajcom Media Expert)",
+    "jazyk": "sk (indexovaná slovenská časť viacjazyčného návodu)",
+    "url": "https://www.mediaexpert.pl/products/files/12/12251885/instrukcja-obslugi-ROCK-MACHINE-Manhattan-60-M17-29-cali.pdf",
+    "strany": [
+      32,
+      61
+    ],
+    "znacka": "Rock Machine",
+    "tema": "návod na obsluhu, horský bicykel"
+  },
+  {
+    "id": 8,
+    "subor": "08_kross_navod_cz.pdf",
+    "nazov": "Kross – Návod k obsluze jízdního kola",
+    "vydavatel": "KROSS S.A. (dokument hostovaný predajcom inSPORTline)",
+    "jazyk": "cs",
+    "url": "https://www.insportline.sk/upload/file/Kola_Kross_-_Manual.pdf",
+    "znacka": "Kross",
+    "tema": "návod na obsluhu, údržba"
+  },
+  {
+    "id": 9,
+    "subor": "09_nariadenie_eu_168_2013_sk.pdf",
+    "nazov": "Nariadenie (EÚ) č. 168/2013 – schvaľovanie vozidiel kategórie L (vymedzenie elektrobicyklov)",
+    "vydavatel": "Úrad pre vydávanie publikácií EÚ (EUR-Lex)",
+    "jazyk": "sk",
+    "url": "https://eur-lex.europa.eu/legal-content/SK/TXT/PDF/?uri=CELEX:32013R0168",
+    "url_stiahnutie": "https://publications.europa.eu/resource/celex/32013R0168",
+    "hlavicky": {
+      "Accept": "application/pdf;type=pdfa1a",
+      "Accept-Language": "slk"
+    },
+    "znacka": null,
+    "tema": "elektrobicykle, legislatíva, 25 km/h, 250 W"
+  },
+  {
+    "id": 10,
+    "subor": "10_zakon_108_2024_ochrana_spotrebitela.pdf",
+    "nazov": "Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa",
+    "vydavatel": "Ministerstvo spravodlivosti SR (Slov-Lex)",
+    "jazyk": "sk",
+    "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2024/108/ZZ_2024_108.pdf",
+    "znacka": null,
+    "tema": "nákup cez internet, odstúpenie od zmluvy, reklamácia"
+  }
+]

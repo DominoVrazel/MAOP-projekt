@@ -1,0 +1,537 @@
+[
+  {
+    "id": 1,
+    "otazka": "Aký elektrobicykel do terénu máte a koľko stojí?",
+    "typ": "ontológia",
+    "ocakavany_zdroj": [],
+    "klucove_slova": [
+      "Tygon R50",
+      "4999"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň,\n\nMám pre vás odporúčanie – Kellys Tygon R50, ktorý je prémiový celoodpružený horský elektrobicykel s elektrickým pohonom. Jeho cena je 4999 €. Tento bicykel je vhodný pre náročné terény a má maximálnu nosnosť 136 kg. [1]\nPre jazdu v náročnom teréne, ako uvádza [1], by mal mať bicykel pláše pneumatiky s priemerom 26“ až 29“.\nElektrobicykel KELLYS je EPAC (Electrically Power Assisted Cycle) s maximálnym výkonom 250 W a maximálnou rýchlosťou 25 km/h, ako uvádza [3]. [3]\nPri používaní elektrobicykla dodržiavajte pokyny z návodu [3] a neprenásobte ho, ako uvádza [4].\nDôležité je, aby ste bicykel nepreťažili, maximálna nosnosť je 136 kg [1]. [5]",
+      "cas_s": 10.0,
+      "entity": "typy: Horský bicykel; elektrický pohon",
+      "fakty_z_ontologie": 1,
+      "najdene_zdroje": [
+        1,
+        4,
+        7
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Dobrý deň,\n\nz dostupných informácií vám odporúčam horské elektrobicykle od značky Trek s nosnosťou až 136 kg. Tieto bicykle sú vhodné pre náročné terény s strmými svahmi a skokmi, ak dodržujete podmienku 4. Cena týchto bicyklov sa môže líšiť, presné čísla v podkladoch nie sú. Rock Machine ponúka elektrobicykle pre rôzne kategórie, vrátane elektrobicyklov s nosnosťou 145 kg. [1, 2, 3, 4]",
+      "cas_s": 5.7,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        4,
+        7
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 2,
+    "otazka": "Hľadám horský bicykel do 1000 eur, čo mi odporúčate?",
+    "typ": "ontológia",
+    "ocakavany_zdroj": [],
+    "klucove_slova": [
+      "Manhattan 70",
+      "Marlin 7"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň,\n\nz dostupných bicyklov v ponuke e-shopu odporúčam Rock Machine Manhattan 70, ktorý stojí 749 €. Tento bicykel je vhodný pre jazdu v teréne a má hmotnosť do 136 kg. [1]",
+      "cas_s": 2.1,
+      "entity": "typy: Horský bicykel; cena do 1000 €",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        1,
+        7
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.5
+    },
+    "bez_ontologie": {
+      "odpoved": "Dobrý deň,\n\nz dostupných informácií vám odporúčam zvážiť horské bicykle od značky Trek. Podľa [1] sú vhodné pre Podmienku 3, čo zahŕňa jazdu v náročnom teréne s malými prekážkami. Ceny týchto bicyklov sa pohybujú od 800 do 1360 eur, v závislosti od modelu a vybavenia.",
+      "cas_s": 2.8,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        6,
+        7
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 3,
+    "otazka": "Z akej krajiny pochádza značka Kellys?",
+    "typ": "ontológia",
+    "ocakavany_zdroj": [],
+    "klucove_slova": [
+      "Slovensk"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Značka Kellys pochádza zo Slovenska. [O]",
+      "cas_s": 1.2,
+      "entity": "značky: Kellys",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "V podkladoch nemám informácie o tom, z akej krajiny pochádza značka Kellys.",
+      "cas_s": 1.5,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 4,
+    "otazka": "Ktoré bicykle patria do prémiovej triedy?",
+    "typ": "ontológia",
+    "ocakavany_zdroj": [],
+    "klucove_slova": [
+      "Tarmac",
+      "Tygon",
+      "Rift Zone"
+    ],
+    "s_ontologiou": {
+      "odpoved": "[O] Marin Rift Zone 2, Kellys Tygon R50 a Specialized Tarmac SL8 patria do prémiovej triedy. Marin Rift Zone 2 stojí 2499 €, Kellys Tygon R50 4999 € a Specialized Tarmac SL8 6499 €.",
+      "cas_s": 2.8,
+      "entity": "kategórie: Prémiová trieda",
+      "fakty_z_ontologie": 3,
+      "najdene_zdroje": [
+        1,
+        2,
+        5
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "V podkladoch nemám informácie o prémiovej triede bicyklov. [O]",
+      "cas_s": 1.5,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        2,
+        5
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 5,
+    "otazka": "Koľko stojí Cannondale Topstone 3 a aký je to typ bicykla?",
+    "typ": "ontológia",
+    "ocakavany_zdroj": [],
+    "klucove_slova": [
+      "1299",
+      "gravel"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Cannondale Topstone 3 stojí 1299 €. [O] Je to Gravel bicykel. [O]",
+      "cas_s": 3.3,
+      "entity": "bicykle: Cannondale Topstone 3; značky: Cannondale",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        1,
+        5
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "V podkladoch nemám informácie o cene Cannondale Topstone 3. Cannondale Topstone je typ bicykla určený pre podmienku 3, ktorý je vhodný pre cross-country jazdu a pre náročné traily. [3, 4] Skoky by nemali byť väčšie ako 61 cm (24\"). [4]",
+      "cas_s": 6.0,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        5,
+        6
+      ],
+      "retrieval_hit": null,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 6,
+    "otazka": "Akou najvyššou rýchlosťou môže motor elektrobicykla pomáhať pri šliapaní a aký môže mať výkon?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      9,
+      4
+    ],
+    "klucove_slova": [
+      "25 km/h",
+      "250 W"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň,\n\nElektrobicykel Kellys EPAC môže mať maximálny výkon 250 W. Jeho maximálna rýchlosť s asistovaním motora je 25 km/h [1, 2]. Výkon motora sa prispôsobí vašej intenzite šliapania a zvolenému režimu – HIGH/VYSOKÁ, STANDARD/ŠTANDARDNÁ, ECO/EKONOMICKÁ alebo AUTO/AUTOMATICKÁ [4].",
+      "cas_s": 5.1,
+      "entity": "elektrický pohon",
+      "fakty_z_ontologie": 1,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Elektrobicykel KELLYS EPAC môže mať maximálny výkon 250 W. [3] Maximálna rýchlosť elektrobicykla EPAC s asistenciou motora je 25 km/h. [1, 2] Pomocný pohon sa bude úmerne zvyšovať podľa toho ako intenzívne budete šliapať do pedálov. [4]",
+      "cas_s": 2.4,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 7,
+    "otazka": "Do koľkých dní môžem odstúpiť od zmluvy, keď kúpim bicykel cez internet?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      10
+    ],
+    "klucove_slova": [
+      "14 dní"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň,\n\nmôžete odstúpiť od zmluvy do 14 dní odo dňa prevzatia tovaru, alebo do 30 dní odo dňa uzavretia zmluvy, ak nebolo tovar prevzatý na mieste predaja. Presné lehoty na odstúpenie od zmluvy sú uvedené v zákone č. 108/2024 Z. z. o ochrane spotrebiteľa [3]. Uplatnite právo na odstúpenie písomnou formou na adresu uvedenú v dokumente [3].",
+      "cas_s": 3.7,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 9,
+      "najdene_zdroje": [
+        4,
+        7,
+        10
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Môžete odstúpiť od zmluvy do 14 dní odo dňa prevzatia tovaru, alebo do 30 dní odo dňa uzavretia zmluvy, ak nebol tovar prevzatý. [3]",
+      "cas_s": 2.1,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        4,
+        7,
+        10
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 8,
+    "otazka": "Do koľkých dní môžem vrátiť bicykel kúpený cez internet?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      10
+    ],
+    "klucove_slova": [
+      "14 dní"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Podľa [1] a [2] máte 14 dní odo dňa prevzatia tovaru alebo uzavretia zmluvy na odstúpenie od zmluvy uzavretej na diaľku alebo mimo prevádzkových priestorov obchodníka. [2] ďalej uvádza, že lehota sa považuje za zachovanú, ak odošlete tovar najneskôr v posledný deň lehoty. [4] stanovuje, že po uplatnení práva na odstúpenie Vám potvrdíme prijatie na trvanlivom médiu.",
+      "cas_s": 5.5,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        10
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Podľa [1] a [2] máte 14 dní odo dňa prevzatia tovaru alebo uzavretia zmluvy na odstúpenie od zmluvy uzavretej na diaľku alebo mimo prevádzkových priestorov obchodníka. [2] ďalej uvádza, že v prípade odstúpenia od zmluvy je spotrebiteľ povinný vrátiť tovar do 14 dní odo dňa odstúpenia. [4] stanovuje, že potvrdenie o odstúpení od zmluvy dostanete bezodkladne na trvanlivom médiu.",
+      "cas_s": 6.1,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        10
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 9,
+    "otazka": "Pri akej teplote treba skladovať batériu elektrobicykla?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      4
+    ],
+    "klucove_slova": [
+      "10",
+      "20"
+    ],
+    "s_ontologiou": {
+      "odpoved": "V podkladoch nemám presné čísla. Skladovacia teplota batérie je podľa Kellys [2] medzi -20 a 60 °C.  Dôležité je, aby ste batériu skladovali mimo dosahu teplôt nad 80 °C, priamych slnečných lúčov a ohňov [3].  Podľa [1] je odporúčaná skladovacia teplota medzi 10 a 20 °C.",
+      "cas_s": 23.3,
+      "entity": "elektrický pohon",
+      "fakty_z_ontologie": 1,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Batériu skladujte v rozsahu 10 - 20 °C [3]. Pri extrémnych teplotách, nad 80 °C, alebo pri priamom slnečnom žiarení, môže dôjsť k vytečeniu kvapaliny a poškodeniu batérie [2]. Ukladajte ju na suchom mieste mimo dosahu otvoreného ohňa a potravín [1].",
+      "cas_s": 6.7,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 10,
+    "otazka": "Čím mám mazať reťaz na bicykli?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      7,
+      8,
+      1
+    ],
+    "klucove_slova": [
+      "olej|maziv"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Používajte reťazové mazivo špecifické pre bicykel [1]. Odporúča sa, aby ste pred mazaním reťaz vyčistili (odmastili) [1]. Na mazanie reťaze odporúčame používať mazivo podľa poveternostných podmienok a prostredia v ktorom jazdíte [2]. Vhodný typ vazelíny si môžete vyžiadať u svojho predajcu [3]. Nikdy nepoužívajte mazivo na boky ráfika alebo na kotúče bŕzd [1].",
+      "cas_s": 9.4,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Používajte reťazové mazivo špecifické pre bicykel [1]. Odporúča sa, aby ste pred mazaním reťaz vyčistili (odmastili) [1]. Na mazanie reťaze odporúčame používať mazivo podľa poveternostných podmienok a prostredia v ktorom jazdíte [2]. Vhodný typ vazelíny si môžete vyžiadať u svojho predajcu [3]. Nikdy nepoužívajte mazivo na boky ráfika alebo na kotúče bŕzd [1].",
+      "cas_s": 12.9,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 11,
+    "otazka": "Čo treba skontrolovať pred každou jazdou?",
+    "typ": "dokumenty",
+    "ocakavany_zdroj": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "klucove_slova": [
+      "brzd"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Pred každou jazdou vykonajte bezpečnostnú kontrolu na rovnom povrchu a mimo premávku. [1] Skontrolujte riadidlá – uistite sa, že sú v uhle 90 stupňov ku kolesu, dostatočne dotiahnuté a žiadne káble nie sú ťahané alebo zachytené. [1] Skontrolujte gripy riadidiel – musia byť bezpečne upevnené a v dobrom stave. [1]  Je dôležité, aby ste sa uistili, že sú riadenia a sedadlá správne dotiahnuté. [3] Pred jazdou si prečítajte návod na použitie bicykla. [2]",
+      "cas_s": 8.9,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        3,
+        5
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 0.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Pred každou jazdou vykonajte bezpečnostnú kontrolu na rovnom povrchu a mimo premávku. [1] Skontrolujte riadidlá – uistite sa, že sú v uhle 90 stupňov ku kolesu, dostatočne dotiahnuté a žiadne káble nie sú ťahané alebo zachytené. [1] Skontrolujte gripy riadidiel – uistite sa, že sú bezpečne upevnené a v dobrom stave. [1] Pred jazdou si prečítajte návod na použitie bicykla. [2, 3] Ak máte pochybnosti, včasné prečítanie návodu je dôležité. [3] Pri dlhšej jazde, alebo po vystavení vode a piesku, čistite a ľahko mazajte reťaz. [4]",
+      "cas_s": 7.8,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        3,
+        5
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 0.0
+    }
+  },
+  {
+    "id": 12,
+    "otazka": "Ako sa mám starať o batériu na Kellys Tygon R50?",
+    "typ": "kombinovaná",
+    "ocakavany_zdroj": [
+      4
+    ],
+    "klucove_slova": [
+      "batéri",
+      "Tygon"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň, s týmito informáciami vám môžem pomôcť. Na batériu Kellys Tygon R50 sa správajte tak, že ju budete udržiavať čistú a suchú. Batériu nečistite rozpúšťadlami ani prúdmi vody. Batériu neponárajte do vody a nevystavujte silným nárazom. Pri nabíjaní používajte iba originálnu nabíjačku Kellys a dodržiavajte podmienky nabíjania. Pred nabíjaním položte nabíjačku na rovný povrch a adaptér zapojte tak, aby smeroval nadol.  Dôležité je, aby ste batériu nenechali v blízkosti zdrojov tepla a aby ste ju pravidelne nabíjali, aby ste predišli úplnému vybitiu. [5]",
+      "cas_s": 22.5,
+      "entity": "bicykle: Kellys Tygon R50; značky: Kellys; elektrický pohon",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        1,
+        4
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Na Kellys Tygon R50 sa správne starajte tak, že ju budete nabíjať len originálnou nabíjačkou. Batériu môžete nabiť priamo na bicykli alebo samostatne. Pred nabíjaním položte nabíjačku batérie na rovný a stabilný povrch. Pri zasúvaní adaptéra do nabíjacieho portu držte nabíjaciu zástrčku tak, aby smerovala nadol k adaptéru. Dbajte na to, aby batéria zostala na 70 % nabitá, ak budete na bicykli dlhodobo jazdiť.",
+      "cas_s": 7.6,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        4,
+        5
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 13,
+    "otazka": "Aký uťahovací moment sa používa pri montáži Specialized Tarmac SL8?",
+    "typ": "kombinovaná",
+    "ocakavany_zdroj": [
+      2
+    ],
+    "klucove_slova": [
+      "Nm"
+    ],
+    "s_ontologiou": {
+      "odpoved": "[6] Pri montáži Specialized Tarmac SL8 sa používa uťahovací moment 6,2 Nm (54,8 in-lbf) pri uťahovaní klinu sedlovky. [6] Pri montáži držiaka prešmykača uťahovacím momentom 2 Nm (17,7 in-lbf). [2]",
+      "cas_s": 3.5,
+      "entity": "bicykle: Specialized Tarmac SL8; značky: Specialized",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        2
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Pri montáži Specialized Tarmac SL8 sa používa uťahovací moment 6,2 Nm (54,8 in-lbf) pri utiahnutí skrutky klinu sedlovky. [6] Pre iné komponenty sú uvedené rôzne uťahovacie momenty v tabuľke [4].",
+      "cas_s": 8.0,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        2
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 14,
+    "otazka": "Čo znamená značka Minimum Insertion na sedlovke bicykla Giant?",
+    "typ": "kombinovaná",
+    "ocakavany_zdroj": [
+      3
+    ],
+    "klucove_slova": [
+      "sedlovk"
+    ],
+    "s_ontologiou": {
+      "odpoved": "V podkladoch nemám informácie o tom, čo znamená značka Minimum Insertion na sedlovke bicykla Giant. [5]",
+      "cas_s": 13.2,
+      "entity": "značky: Giant",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        2,
+        3,
+        5
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "Značka Minimum Insertion na sedlovke bicykla Giant znamená minimálnu hĺbku zasunutia sedlovky do rámu, ako uvádza výrobca. [1] Je dôležité dodržiavať túto specifikáciu, aby ste zabránili poškodeniu rámu a sedlovky. [2] Pre istotu by ste mali využiť aj priezračný otvor v sedlovke, ak takový bicykel má. [3]",
+      "cas_s": 7.9,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        2,
+        3,
+        5
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  },
+  {
+    "id": 15,
+    "otazka": "Aký tlak mám nahustiť do pneumatík na Kross Trans 4.0?",
+    "typ": "kombinovaná",
+    "ocakavany_zdroj": [
+      8
+    ],
+    "klucove_slova": [
+      "tlak",
+      "pneumatik"
+    ],
+    "s_ontologiou": {
+      "odpoved": "Dobrý deň,\n\npodľa [1] a [2] by ste mali nahustiť pneumatiky na tlak odporúčaný výrobcom, ktorý je uvedený na boku pneumatiky.  [1] a [2] odporúčajú používať pumpu s manometrom a dodržiavať odporúčané rozsahy tlaku. [4] odporúča konzultovať tlak s predajcom a pravidelne kontrolovať tlak pred jazdou. [5] uvádza, že pri nastavovaní tlumiča sa otáčanie proti smeru hodinových ručičiek môže dosiahnuť opačný efekt.",
+      "cas_s": 7.5,
+      "entity": "bicykle: Kross Trans 4.0; značky: Kross",
+      "fakty_z_ontologie": 2,
+      "najdene_zdroje": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    },
+    "bez_ontologie": {
+      "odpoved": "V kontexte nemám presné údaje o odporúčanom tlaku pre pneumatiky na Kross Trans 4.0. [1] a [2] uvádzajú, že tlak v pneumatikách by mal byť podľa odporúčaného rozsahu, ktorý nájdete na boku plášťa alebo na ráfiku, a nikdy by nemal byť prekračovaný. [3] tiež upozorňuje na dôležitosť dodržiavania tlakov predpísaných výrobcmi a uvedených na boku pneumatiky. [4] upozorňuje na to, aby ste sa uistili, že pumpa je vhodná pre váš ventil.",
+      "cas_s": 11.7,
+      "entity": "žiadne",
+      "fakty_z_ontologie": 0,
+      "najdene_zdroje": [
+        1,
+        2,
+        8
+      ],
+      "retrieval_hit": true,
+      "klucove_slova": 1.0
+    }
+  }
+]

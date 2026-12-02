@@ -1,0 +1,23 @@
+# Variant: aplikácia v Dockeri, Ollama nainštalovaná priamo v systéme (Windows/macOS/Linux).
+# Stabilnejšie na notebookoch, kde je GPU cez WSL nespoľahlivé.
+#   docker compose -f docker-compose.host-ollama.yml up -d --build   →  http://localhost:7860
+# Ollama v systéme musí mať modely (nižšie). Ak sa kontajner k nej nevie pripojiť, nastav premennú
+# prostredia OLLAMA_HOST=0.0.0.0 (vo Windows: Nastavenia → Premenné prostredia) a reštartuj Ollamu.
+#   ollama pull gemma3:4b && ollama pull bge-m3
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      LLM_MODEL: ${LLM_MODEL:-gemma3:4b}
+      EMBED_MODEL: ${EMBED_MODEL:-bge-m3}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - chroma:/app/chroma_db
+    restart: unless-stopped
+
+volumes:
+  chroma:
